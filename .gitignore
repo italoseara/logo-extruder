@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+
+# Generated output. The scripts write next to themselves unless you pass
+# --dir, so keep the artefacts out of the tree by default.
+/out/
+/*.bbmodel
+/*.gif
+/*.json
+/*.png
